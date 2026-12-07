@@ -80,8 +80,8 @@ function pmprosl_check_plugins() {
 		$notice .= sprintf( esc_html__( 'Paid Memberships Pro Social Login will use %s for social login integration. Deactivate the plugins you don\'t want to use or use the pmprosl_login_shortcode filter to change this behavior.', 'pmpro-social-login' ), esc_html( $active_plugins[0]['name'] ) );
 	} elseif( $active_plugin_count < 1 ) {
 		// no plugins installed, warn about that
-		/* translators: %1$s is a link to the Nextend plugin, %2$s is a link to the Super Socializer plugin */
-		$notice = sprintf( esc_html__( 'The Social Login Add On for Paid Memberships Pro requires either the %1$s or %2$s plugin to be installed and configured.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>', '<a target="_blank" href="https://wordpress.org/plugins/super-socializer/">Super Socializer</a>' );
+		/* translators: %s is a link to the Nextend Social Login plugin */
+		$notice = sprintf( esc_html__( 'The Social Login Add On for Paid Memberships Pro requires the %s plugin to be installed and configured.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>' );
 	} else {
 		// Just one plugin installed. Remove the notice.
 		$notice = '';
