@@ -7,7 +7,7 @@
 
 ### Welcome to the Paid Memberships Pro - Social Login GitHub Repository
 
-Offer social login for your membership site’s checkout and log in forms. This Add On connects the [Nextend Social Login](https://wordpress.org/plugins/nextend-facebook-connect/) and [Super Socializer](https://wordpress.org/plugins/super-socializer/) plugins with your PMPro site.
+Offer social login for your membership site’s checkout and log in forms. This Add On connects the [Nextend Social Login](https://wordpress.org/plugins/nextend-facebook-connect/) plugin with your PMPro site.
 
 For more information please visit [https://www.paidmembershipspro.com/add-ons/social-login-add-on/](https://www.paidmembershipspro.com/add-ons/social-login-add-on/).
 

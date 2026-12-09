@@ -7,18 +7,18 @@ Stable tag: 1.1.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Offer social login for your membership site’s checkout and log in forms. This Add On connects the Nextend Social Login and Super Socializer plugin with your PMPro site.
+Offer social login for your membership site’s checkout and log in forms. This Add On connects the Nextend Social Login plugin with your PMPro site.
 
 == Description ==
 
 Give members a faster, easier checkout with our Social Login Add On. Allow members to log in using their favorite social networks, making your membership sign up process seamless and hassle-free.
 
-Requires Paid Memberships Pro and either Nextend Social Login or Super Socializer installed and activated.
+Requires Paid Memberships Pro and Nextend Social Login installed and activated.
 
 == Installation ==
 
 = Prerequisites =
-1. You must have Paid Memberships Pro and either Nextend Social Login (https://wordpress.org/plugins/nextend-facebook-connect/) or Super Socializer (https://wordpress.org/plugins/super-socializer/) installed and activated on your site.
+1. You must have Paid Memberships Pro and Nextend Social Login (https://wordpress.org/plugins/nextend-facebook-connect/) installed and activated on your site.
 
 = Download, Install and Activate! =
 1. Download the latest version of the plugin.
