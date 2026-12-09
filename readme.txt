@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: pmpro, paid memberships pro, members, social login
 Requires at least: 5.4
-Tested up to: 7.1
-Stable tag: 1.1.3
+Tested up to: 7.2
+Stable tag: 1.1.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -33,6 +33,9 @@ Requires Paid Memberships Pro and Nextend Social Login installed and activated.
 3. To set the default level to users logging in for the first time via Social Login, edit the Membership Level and check the box to "Make this the default level to users logging in for the first time via Social Login".
 
 == Changelog ==
+
+= 1.1.4 - 2026-12-09 =
+* ENHANCEMENT: No longer recommending the Super Socializer plugin, which was closed on WordPress.org for a security issue. Sites still using Super Socializer now see an admin notice recommending Nextend Social Login. #34 (@dwanjuki)
 
 = 1.1.3 - 2026-09-29 =
 * SECURITY: Improved sanitization and escaping throughout the plugin to resolve Plugin Check security findings. #32 (@dparker1005)
