@@ -82,6 +82,10 @@ function pmprosl_check_plugins() {
 		// no plugins installed, warn about that
 		/* translators: %s is a link to the Nextend Social Login plugin */
 		$notice = sprintf( esc_html__( 'The Social Login Add On for Paid Memberships Pro requires the %s plugin to be installed and configured.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>' );
+	} elseif ( 'THE_CHAMP_SS_VERSION' === $active_plugins[0]['constant'] ) {
+		// Super Socializer was closed on WordPress.org for a security issue. Recommend switching.
+		/* translators: %s is a link to the Nextend Social Login plugin */
+		$notice = sprintf( esc_html__( 'Super Socializer has been closed on WordPress.org for a security issue. We recommend switching to the %s plugin for social login on your membership site.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>' );
 	} else {
 		// Just one plugin installed. Remove the notice.
 		$notice = '';
