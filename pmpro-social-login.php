@@ -143,7 +143,7 @@ function pmprosl_pmpro_membership_level_before_content_settings()
 		<div class="pmpro_section_toggle">
 			<button class="pmpro_section-toggle-button" type="button" aria-expanded="true">
 				<span class="dashicons dashicons-arrow-up-alt2"></span>
-				<?php esc_html_e( 'Social Login Settings', 'pmpro-approvals' ); ?>
+				<?php esc_html_e( 'Social Login Settings', 'pmpro-social-login' ); ?>
 			</button>
 		</div>
 		<div class="pmpro_section_inside">
@@ -211,8 +211,8 @@ function pmprosl_pmpro_user_fields() {
 	$hide_social_login = get_option( "level_" . $pmpro_level->id . "_hide_social_login" );
 	$login_shortcode = do_shortcode( pmprosl_get_login_shortcode() );
 
-	// don't show this if we don't have a shortcode or the shortcode is empty
-	if ( empty( get_option( 'pmpro_social_login_shortcode' ) ) || empty( $login_shortcode ) ) {
+	// Don't show this if the shortcode is empty. Check the filtered shortcode, not the saved option, so the pmprosl_login_shortcode filter can add a plugin that isn't detected.
+	if ( empty( $login_shortcode ) ) {
 		return;
 	}
 
@@ -249,12 +249,7 @@ add_action( 'pmpro_checkout_after_pricing_fields','pmprosl_pmpro_user_fields' );
 
 // Choose which shortcode to display
 function pmprosl_get_login_shortcode() {
-	global $wp, $pmpro_pages;
 	$plugin = get_option( 'pmpro_social_login_shortcode' );
-	// if using Nextend and coming from checkout, make sure we redirect back to checkout
-	if($plugin === '[nextend_social_login]' && is_page( $pmpro_pages['checkout'] ) ){
-		$plugin === '[nextend_social_login redirect=' . 	home_url(add_query_arg(array($_GET), $wp->request)) . ']'; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only, no state change. Note: this line is a comparison (===), not an assignment, so its result is unused; escape the $_GET values if it is ever changed to assign.
-	}
 	$plugin = apply_filters( 'pmprosl_login_shortcode', $plugin );
 	return $plugin;
 }
