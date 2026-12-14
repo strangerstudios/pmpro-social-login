@@ -86,6 +86,10 @@ function pmprosl_check_plugins() {
 		// Super Socializer was closed on WordPress.org for a security issue. Recommend switching.
 		/* translators: %s is a link to the Nextend Social Login plugin */
 		$notice = sprintf( esc_html__( 'Super Socializer has been closed on WordPress.org for a security issue. We recommend switching to the %s plugin for social login on your membership site.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>' );
+	} elseif ( 'WORDPRESS_SOCIAL_LOGIN_ABS_PATH' === $active_plugins[0]['constant'] ) {
+		// WordPress Social Login was also closed on WordPress.org for a security issue. Recommend switching.
+		/* translators: %s is a link to the Nextend Social Login plugin */
+		$notice = sprintf( esc_html__( 'WordPress Social Login has been closed on WordPress.org for a security issue. We recommend switching to the %s plugin for social login on your membership site.', 'pmpro-social-login' ), '<a target="_blank" href="https://wordpress.org/plugins/nextend-facebook-connect/">Nextend Social Login</a>' );
 	} else {
 		// Just one plugin installed. Remove the notice.
 		$notice = '';
